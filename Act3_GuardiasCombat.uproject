@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "5.7",
+	"EngineAssociation": "5.9",
 	"Category": "",
 	"Description": "",
 	"Plugins": [
@@ -15,8 +15,5 @@
 			"Name": "GameplayStateTree",
 			"Enabled": true
 		}
-	],
-	"TargetPlatforms": [
-		"Windows"
 	]
 }
